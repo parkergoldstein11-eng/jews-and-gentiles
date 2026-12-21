@@ -9,3 +9,4 @@ template.html
 refresh.sh
 .DS_Store
 cache/
+fc_archive/
